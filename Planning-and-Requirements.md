@@ -10,4 +10,4 @@ Release 3: April 26
 
 1st week, Sprint 1
 
-
+![](https://github.com/danielsteenblik/Spring2016CMPT322/blob/master/wiki/images/sprint-roadmap-excel.png)
