@@ -1,17 +1,17 @@
-# Sprint 1
+### Sprint 1
 * Kickoff, Concept, Roadmap, Drawings, Technology selections, Feasibility, Collaboration Site
 
-# Sprint 2
+### Sprint 2
 * Scope/Plan, Detailed Drawings, Preliminary Designs, User Stories, Testing Discussions
 
-# Sprint 3
+### Sprint 3
 * Technology Prototyping, Development Environments
 * Build tools, Deployment server, git setup
 * Prototyping turbogears/ming/mongodb
 * Prototyping javascript/CSS3/HTML5 animations
 * More detailed drawings of concept
 
-# Sprint 4 (Ends with R1)
+### Sprint 4 (Ends with R1)
 * datamodel
 * Game prototype (bypassing details like user login, saving)
 * New teacher story
@@ -19,10 +19,10 @@
 * Basic navigation/breadcrumbs
 * Able to deploy to server (aws?)
 
-# Sprint 5 
+### Sprint 5 
 
-# Sprint 6
+### Sprint 6 (Ends with R2)
 
-# Sprint 7
+### Sprint 7
 
-# Sprint 8
+### Sprint 8 (Ends with Final Release)
