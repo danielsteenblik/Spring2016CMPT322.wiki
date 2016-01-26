@@ -28,4 +28,5 @@
 ### Sprint 8 (Ends with Final Release)
 
 
+### Task Brainstorm
 ![](https://github.com/danielsteenblik/Spring2016CMPT322/blob/master/wiki/images/elephantofsurprise-taskbrainstorm.JPG)
