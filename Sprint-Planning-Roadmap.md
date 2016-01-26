@@ -26,6 +26,7 @@
 * Save Game story
 
 ### Sprint 6 (Ends with R2)
+* _R2 Goals: user login/logout, new teacher, add student, play game, save score_
 * Teacher Add Phone Number story
 * Student vs Teacher Roles 
 
@@ -33,8 +34,11 @@
 * Teacher View Scores story
 
 ### Sprint 8 (Ends with Final Release)
+* _R3 Goals: polished release, user documentation, all stories_
+* User Documentation
 * Sounds
 * Improved Animations
+* Post high scores to twitter
 
 ### Task Brainstorm
 ![](https://github.com/danielsteenblik/Spring2016CMPT322/blob/master/wiki/images/elephantofsurprise-taskbrainstorm.JPG)
