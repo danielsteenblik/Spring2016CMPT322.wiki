@@ -18,16 +18,23 @@
 * New teacher story
 * Add Student story
 * Basic navigation/breadcrumbs
+* Graphics/Art
 * Able to deploy to server (aws?)
 
 ### Sprint 5 
+* Student play game story
+* Save Game story
 
 ### Sprint 6 (Ends with R2)
+* Teacher Add Phone Number story
+* Student vs Teacher Roles 
 
 ### Sprint 7
+* Teacher View Scores story
 
 ### Sprint 8 (Ends with Final Release)
-
+* Sounds
+* Improved Animations
 
 ### Task Brainstorm
 ![](https://github.com/danielsteenblik/Spring2016CMPT322/blob/master/wiki/images/elephantofsurprise-taskbrainstorm.JPG)
