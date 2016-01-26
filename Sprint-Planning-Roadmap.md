@@ -11,7 +11,7 @@
 * Prototyping javascript/CSS3/HTML5 animations
 * More detailed drawings of concept
 
-### Sprint 4 (Ends with R1)
+### Sprint 4 (Ends with R1) (R1 Goals, technologies working together, game animations prototyped)
 * datamodel
 * Game prototype (bypassing details like user login, saving)
 * New teacher story
