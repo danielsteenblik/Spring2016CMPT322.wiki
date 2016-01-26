@@ -12,7 +12,7 @@
 * More detailed drawings of concept
 
 ### Sprint 4 (Ends with R1) R1 Goals, technologies working together, game animations prototyped
-* _R1 Goals, technologies working together, game animations prototyped_
+* _R1 Goals: technologies working together, game animations prototyped_
 * datamodel
 * Game prototype (bypassing details like user login, saving)
 * New teacher story
